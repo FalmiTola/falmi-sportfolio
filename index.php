@@ -162,7 +162,7 @@ include __DIR__ . '/components/header.php';
             <i class="fas fa-paper-plane"></i>
             Contact Me
           </a>
-          <a href="/portfolio/assets/img/cv-placeholder.pdf" download class="btn btn-ghost" id="hero-download-cv">
+          <a href="assets/img/cv-placeholder.pdf" download class="btn btn-ghost" id="hero-download-cv">
             <i class="fas fa-download"></i>
             Download CV
           </a>
@@ -578,6 +578,6 @@ include __DIR__ . '/components/header.php';
 <?php include __DIR__ . '/components/footer.php'; ?>
 
 <!-- Main JS -->
-<script src="/portfolio/assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
