@@ -1,0 +1,10 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# XAMPP/Apache specific
+.htaccess
+error_log
+
+# Project specific
+assets/img/cv-placeholder.pdf
