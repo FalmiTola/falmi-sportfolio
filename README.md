@@ -26,6 +26,7 @@ A premium, dark-themed personal developer portfolio website built with modern fr
 1. Clone the repository into your `htdocs` folder.
 2. Start **Apache** in XAMPP.
 3. Visit `http://localhost/portfolio`.
-
+## 🔗 Live Demo  
+Check out the live version: [falmis-portfolio.onrender.com](https://falmis-portfolio.onrender.com)
 ---
 **Created by [Felmeta Tola](https://github.com/FalmiTola)**
